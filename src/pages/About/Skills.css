@@ -1,0 +1,29 @@
+.skills{
+    margin-top:120px;
+    text-align:center;
+}
+
+.skills h3{
+    color:#555;
+    font-size:30px;
+    margin-bottom:40px;
+}
+
+/* container */
+
+.skills-slider{
+    width:100%;
+    overflow:hidden;
+}
+
+/* icons */
+
+.skills-track{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    width:100%;
+}
+.skills-track span{padding:10px 16px;border:1px solid #dce3ef;border-radius:999px;background:#fff;color:#2e3c55;font-weight:700}

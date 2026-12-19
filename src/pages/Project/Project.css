@@ -1,0 +1,106 @@
+.project{
+    margin:70px auto;
+    max-width:1200px;
+    padding:40px;
+}
+
+.title{
+    margin-bottom:70px;
+    font-size:42px;
+    color:#625f5f;
+    text-align:center;
+    position:relative;
+}
+
+.title::after{
+    content:"";
+    width:120px;
+    height:3px;
+    background:#3e3e3e;
+    display:block;
+    margin:15px auto 0;
+    border-radius:2px;
+}
+
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+/* CARD */
+
+.project-card{
+    background:#f7f7f7;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.35s;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* TEXT */
+
+.project-card h3{
+    font-size:20px;
+    margin:15px;
+    color:#333;
+}
+
+.project-card p{
+    margin:0 15px 15px;
+    font-size:14px;
+    color:#666;
+    line-height:1.5;
+}
+
+/* SKILLS */
+
+.project .skills{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-bottom:12px;
+}
+
+.project .skills span{
+    font-size:12px;
+    padding:4px 8px;
+    background:#e9e9e9;
+    color:#555;
+    border-radius:4px;
+}
+
+/* BUTTONS */
+
+.btns{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    padding-bottom:18px;
+}
+
+.btn{
+    padding:7px 16px;
+    border-radius:25px;
+    border:1px solid #333;
+    text-decoration:none;
+    font-size:13px;
+    color:#333;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#333;
+    color:#fff;
+}
+
+@media(max-width:900px){
+  .projects-container{grid-template-columns:1fr}
+  .project{padding:30px 20px}
+}
