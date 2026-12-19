@@ -1,72 +1,61 @@
-![Logo](Photo.png)
+# Karan Ambhore - Portfolio
 
-# Amine Portfolio Showcase 💻
+A responsive personal portfolio built with React and Vite. It introduces my background in Python development, data science, and machine learning, and highlights my education, experience, skills, and projects.
 
-Welcome to Amine's Portfolio Showcase!
-A modern and elegant personal portfolio website built to present my projects, skills, and professional journey using React.js.
----
+## Portfolio sections
 
-## Live Demo 🚀
+- **About** - Career interests, background, and technical skills
+- **Education** - B.E. in Information Technology
+- **Projects** - Selected data, analytics, and AI projects
+- **Experience** - Data Science with Generative AI and Full Stack Python internships
+- **Contact** - Contact details and a message form that opens an email draft
 
-You can view the live website here: [Live Demo](https://saboo24.github.io/Portfolio11/)
+## Featured projects
 
----
+- **SmartBiz AI** - Retail sales analytics with Python, Flask, MySQL, machine learning, and Power BI
+- **Offline GenAI Chatbot** - Local chatbot built with Python, PyTorch, and Hugging Face Transformers
+- **Customer Churn Analysis** - Customer behavior analysis using Python, SQL, and data visualization
 
-## 🌟 Website Sections
+Project cards link to their GitHub repositories.
 
-- **Home**: Developer introduction with avatar and short description  
-- **About**: Experience, tech stack, personal insights, and skill cards  
-- **Projects**: Showcase of projects with images, descriptions, and skills  
-- **Services**: Highlighting services offered with interactive cards  
-- **Contact**: Contact form and social links with interactive hover effects  
+## Tech stack
 
----
+- React 19 and JavaScript
+- Vite
+- CSS
+- React Icons
+- Python, Pandas, NumPy, Scikit-learn, SQL, and Power BI (featured project and skill areas)
 
-## ⚡ Features
+## Run locally
 
-- Clean & modern UI design
-- Smooth animations and transitions
-- Fully responsive (Desktop / Tablet / Mobile)
-- Interactive sections & hover effects
-- Clean and organized code structure
-- Fast performance & lightweight 
+### Requirements
 
----
+- Node.js
+- npm
 
-## 🛠 Technologies Used
-
-- **React.js** – Building reusable UI components  
-- **Vite** – Fast development environment and build tool  
-- **JavaScript (ES6+)** – Application logic and functionality  
-- **CSS3** – Styling and responsive layout  
-- **Font Awesome / Boxicons** – Icons – Scroll animations  
-
----
-
-## License
-
-This project is licensed under the terms described in the [LICENSE](LICENSE) file.
-
----
-
-## 🚀 How to Use / Customize
-
-1. **Clone the repository:**
-
- ---
-
-## 📬 Contact
-
-- Email: aminehamzaoui1925@gmail.com   
-- Location: Boumerdès, Algeria  
-- LinkedIn: [LinkedIn](https://www.linkedin.com/in/mohamed-amine-hamzaoui-a2453a35b/)  
-- GitHub: [GitHub](https://github.com/Saboo24)  
-- Instagram: [Instagram](https://www.instagram.com/a__m.i.n__e/?utm_source=ig_web_button_share_sheet)
-
----
-
-Made with ❤️ by **Amine Hamzaoui**
-
+### Setup
 
 ```bash
-git clone https://github.com/Saboo24/portofolio11.git
+git clone https://github.com/karanambhore07-source/Portfolio.git
+cd Portfolio
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite to view the portfolio.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create a production build in `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
+
+## Contact
+
+- **Email:** [karanambhore07@gmail.com](mailto:karanambhore07@gmail.com)
+- **GitHub:** [karanambhore07-source](https://github.com/karanambhore07-source)
+- **LinkedIn:** [karan-ambhore07](https://linkedin.com/in/karan-ambhore07)
+- **Location:** Akola, Maharashtra, India
